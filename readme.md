@@ -52,7 +52,7 @@ GHD_Ticket_Monitor/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/GHD_Ticket_Monitor.git
+git clone https://github.com/amankumar-dev/GHD_Ticket_Monitor.git
 cd GHD_Ticket_Monitor
 ```
 
