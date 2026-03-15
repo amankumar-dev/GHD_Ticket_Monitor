@@ -1,0 +1,101 @@
+ticket_id,user_name,issue_type,priority,status,created_at,resolved_at
+1,aman,VPN Issue,High,Resolved,2025-06-01 09:15:00,2025-06-01 13:40:00
+2,rahul,Network,Medium,Resolved,2025-06-01 10:05:00,2025-06-02 11:10:00
+3,priya,Laptop Issue,Low,Open,2025-06-01 11:20:00,
+4,sneha,Software Install,Medium,Resolved,2025-06-02 09:00:00,2025-06-02 12:30:00
+5,rohit,Email Issue,High,Resolved,2025-06-02 10:45:00,2025-06-03 14:00:00
+6,vikas,BitLocker,High,Open,2025-06-02 12:10:00,
+7,neha,VPN Issue,Low,Resolved,2025-06-03 09:25:00,2025-06-03 10:10:00
+8,karan,Network,High,Resolved,2025-06-03 11:00:00,2025-06-04 15:00:00
+9,anita,Laptop Issue,Medium,Resolved,2025-06-03 14:30:00,2025-06-03 18:00:00
+10,deepak,Software Install,Low,Open,2025-06-04 09:40:00,
+11,arjun,Email Issue,Medium,Resolved,2025-06-04 10:00:00,2025-06-04 13:30:00
+12,megha,VPN Issue,High,Resolved,2025-06-04 12:15:00,2025-06-05 16:00:00
+13,sachin,Network,Low,Resolved,2025-06-05 09:10:00,2025-06-05 11:20:00
+14,kavya,Laptop Issue,High,Open,2025-06-05 10:30:00,
+15,ravi,Software Install,Medium,Resolved,2025-06-05 11:45:00,2025-06-06 14:10:00
+16,nisha,Email Issue,Low,Resolved,2025-06-06 09:00:00,2025-06-06 09:50:00
+17,manish,VPN Issue,Medium,Resolved,2025-06-06 10:20:00,2025-06-07 13:00:00
+18,pooja,Network,High,Resolved,2025-06-06 11:10:00,2025-06-08 15:40:00
+19,ankit,Laptop Issue,Low,Open,2025-06-07 09:35:00,
+20,simran,Software Install,Medium,Resolved,2025-06-07 10:45:00,2025-06-07 16:20:00
+21,harsh,Email Issue,High,Resolved,2025-06-07 12:00:00,2025-06-09 14:00:00
+22,divya,VPN Issue,Medium,Resolved,2025-06-08 09:20:00,2025-06-08 11:00:00
+23,rohan,Network,Low,Resolved,2025-06-08 10:30:00,2025-06-08 13:15:00
+24,isha,Laptop Issue,High,Resolved,2025-06-08 11:40:00,2025-06-10 12:00:00
+25,tarun,Software Install,Low,Open,2025-06-09 09:10:00,
+26,sakshi,Email Issue,Medium,Resolved,2025-06-09 10:50:00,2025-06-09 15:20:00
+27,ajay,VPN Issue,High,Resolved,2025-06-09 12:30:00,2025-06-11 16:00:00
+28,rina,Network,Medium,Resolved,2025-06-10 09:25:00,2025-06-10 11:40:00
+29,mohit,Laptop Issue,Low,Resolved,2025-06-10 10:35:00,2025-06-10 14:00:00
+30,swati,Software Install,High,Open,2025-06-10 12:15:00,
+31,gaurav,Email Issue,Medium,Resolved,2025-06-11 09:10:00,2025-06-11 12:00:00
+32,riya,VPN Issue,Low,Resolved,2025-06-11 10:20:00,2025-06-11 11:00:00
+33,abhishek,Network,High,Resolved,2025-06-11 11:45:00,2025-06-12 16:30:00
+34,anjali,Laptop Issue,Medium,Open,2025-06-12 09:30:00,
+35,suraj,Software Install,Low,Resolved,2025-06-12 10:50:00,2025-06-12 12:40:00
+36,tina,Email Issue,High,Resolved,2025-06-12 12:00:00,2025-06-13 14:30:00
+37,aditya,VPN Issue,Medium,Resolved,2025-06-13 09:10:00,2025-06-13 11:00:00
+38,monika,Network,Low,Open,2025-06-13 10:25:00,
+39,rahul,Laptop Issue,High,Resolved,2025-06-13 11:40:00,2025-06-15 15:00:00
+40,neha,Software Install,Medium,Resolved,2025-06-14 09:20:00,2025-06-14 12:10:00
+41,aman,Email Issue,Low,Resolved,2025-06-14 10:30:00,2025-06-14 11:15:00
+42,vikas,VPN Issue,High,Open,2025-06-14 12:00:00,
+43,priya,Network,Medium,Resolved,2025-06-15 09:25:00,2025-06-15 13:00:00
+44,rohit,Laptop Issue,Low,Resolved,2025-06-15 10:35:00,2025-06-15 12:30:00
+45,sneha,Software Install,High,Resolved,2025-06-15 11:50:00,2025-06-17 16:00:00
+46,karan,Email Issue,Medium,Open,2025-06-16 09:15:00,
+47,megha,VPN Issue,Low,Resolved,2025-06-16 10:20:00,2025-06-16 11:00:00
+48,deepak,Network,High,Resolved,2025-06-16 11:30:00,2025-06-18 14:00:00
+49,kavya,Laptop Issue,Medium,Resolved,2025-06-17 09:40:00,2025-06-17 13:20:00
+50,ravi,Software Install,Low,Open,2025-06-17 10:50:00,
+51,nisha,Email Issue,High,Resolved,2025-06-17 12:00:00,2025-06-19 15:00:00
+52,ankit,VPN Issue,Medium,Resolved,2025-06-18 09:20:00,2025-06-18 11:00:00
+53,simran,Network,Low,Resolved,2025-06-18 10:30:00,2025-06-18 13:00:00
+54,harsh,Laptop Issue,High,Open,2025-06-18 11:45:00,
+55,divya,Software Install,Medium,Resolved,2025-06-19 09:30:00,2025-06-19 14:10:00
+56,ajay,Email Issue,Low,Resolved,2025-06-19 10:40:00,2025-06-19 12:30:00
+57,rohan,VPN Issue,High,Resolved,2025-06-19 12:00:00,2025-06-21 16:00:00
+58,isha,Network,Medium,Open,2025-06-20 09:15:00,
+59,tarun,Laptop Issue,Low,Resolved,2025-06-20 10:30:00,2025-06-20 12:00:00
+60,sakshi,Software Install,High,Resolved,2025-06-20 11:45:00,2025-06-22 14:30:00
+61,gaurav,Email Issue,Medium,Resolved,2025-06-21 09:20:00,2025-06-21 12:00:00
+62,riya,VPN Issue,Low,Open,2025-06-21 10:35:00,
+63,abhishek,Network,High,Resolved,2025-06-21 11:50:00,2025-06-23 15:40:00
+64,anjali,Laptop Issue,Medium,Resolved,2025-06-22 09:30:00,2025-06-22 13:20:00
+65,suraj,Software Install,Low,Resolved,2025-06-22 10:45:00,2025-06-22 12:30:00
+66,tina,Email Issue,High,Open,2025-06-22 12:00:00,
+67,aditya,VPN Issue,Medium,Resolved,2025-06-23 09:10:00,2025-06-23 11:00:00
+68,monika,Network,Low,Resolved,2025-06-23 10:25:00,2025-06-23 13:10:00
+69,rahul,Laptop Issue,High,Resolved,2025-06-23 11:40:00,2025-06-25 14:00:00
+70,neha,Software Install,Medium,Open,2025-06-24 09:15:00,
+71,aman,Email Issue,Low,Resolved,2025-06-24 10:30:00,2025-06-24 11:00:00
+72,vikas,VPN Issue,High,Resolved,2025-06-24 12:00:00,2025-06-26 15:30:00
+73,priya,Network,Medium,Resolved,2025-06-25 09:20:00,2025-06-25 12:40:00
+74,rohit,Laptop Issue,Low,Open,2025-06-25 10:35:00,
+75,sneha,Software Install,High,Resolved,2025-06-25 11:50:00,2025-06-27 16:00:00
+76,karan,Email Issue,Medium,Resolved,2025-06-26 09:10:00,2025-06-26 12:30:00
+77,megha,VPN Issue,Low,Resolved,2025-06-26 10:20:00,2025-06-26 11:10:00
+78,deepak,Network,High,Open,2025-06-26 11:30:00,
+79,kavya,Laptop Issue,Medium,Resolved,2025-06-27 09:40:00,2025-06-27 13:20:00
+80,ravi,Software Install,Low,Resolved,2025-06-27 10:50:00,2025-06-27 12:30:00
+81,nisha,Email Issue,High,Resolved,2025-06-27 12:00:00,2025-06-29 14:00:00
+82,ankit,VPN Issue,Medium,Open,2025-06-28 09:15:00,
+83,simran,Network,Low,Resolved,2025-06-28 10:30:00,2025-06-28 13:00:00
+84,harsh,Laptop Issue,High,Resolved,2025-06-28 11:45:00,2025-06-30 16:00:00
+85,divya,Software Install,Medium,Resolved,2025-06-29 09:20:00,2025-06-29 14:10:00
+86,ajay,Email Issue,Low,Open,2025-06-29 10:40:00,
+87,rohan,VPN Issue,High,Resolved,2025-06-29 12:00:00,2025-07-01 15:00:00
+88,isha,Network,Medium,Resolved,2025-06-30 09:15:00,2025-06-30 12:40:00
+89,tarun,Laptop Issue,Low,Resolved,2025-06-30 10:30:00,2025-06-30 13:00:00
+90,sakshi,Software Install,High,Open,2025-06-30 11:45:00,
+91,gaurav,Email Issue,Medium,Resolved,2025-07-01 09:20:00,2025-07-01 12:00:00
+92,riya,VPN Issue,Low,Resolved,2025-07-01 10:35:00,2025-07-01 11:10:00
+93,abhishek,Network,High,Resolved,2025-07-01 11:50:00,2025-07-03 15:40:00
+94,anjali,Laptop Issue,Medium,Open,2025-07-02 09:30:00,
+95,suraj,Software Install,Low,Resolved,2025-07-02 10:45:00,2025-07-02 12:30:00
+96,tina,Email Issue,High,Resolved,2025-07-02 12:00:00,2025-07-04 14:30:00
+97,aditya,VPN Issue,Medium,Resolved,2025-07-03 09:10:00,2025-07-03 11:00:00
+98,monika,Network,Low,Open,2025-07-03 10:25:00,
+99,rahul,Laptop Issue,High,Resolved,2025-07-03 11:40:00,2025-07-05 14:00:00
+100,neha,Software Install,Medium,Resolved,2025-07-04 09:15:00,2025-07-04 12:10:00
