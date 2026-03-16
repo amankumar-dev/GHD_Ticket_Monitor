@@ -97,7 +97,7 @@ CREATE DATABASE ghd_ticket_monitor;
 Create a `.env` file in root folder:
 
 ```
-DB_NAME=ghd_ticket_monitor
+DB_NAME=ghdDB
 DB_USER=your_username
 DB_PASSWORD=your_password
 DB_HOST=localhost
